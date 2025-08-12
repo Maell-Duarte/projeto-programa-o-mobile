@@ -28,3 +28,4 @@ if (operador === "+") {
 // Exibir o resultado
 console.log(`Resultado: ${resultado}`);
 
+//teste
